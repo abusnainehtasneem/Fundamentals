@@ -172,3 +172,39 @@ a {
   object-fit: cover;
   border-radius: 12px;
 }
+
+.hero-image {
+  position: relative;
+}
+
+.hero-card {
+  position: absolute;
+  left: -24px;
+  bottom: -24px;
+  width: 260px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.hero-card strong {
+  display: block;
+  font-size: 14px;
+}
+
+.hero-card span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #717182;
+}
+
+.quote {
+  font-size: 12px;
+}
+
+.stars {
+  margin-top: 6px;
+  font-size: 12px;
+}
