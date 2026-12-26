@@ -354,3 +354,51 @@ a {
   border-radius: 8px;
   font-size: 13px;
 }
+.explore-box,
+.consult-box {
+  padding: 40px 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.explore-box {
+  margin-top: 48px;
+  background: #ececf0;
+}
+
+.consult-box {
+  margin-top: 28px;
+  background: #030213;
+  color: white;
+}
+
+.explore-box h3,
+.consult-box h3 {
+  font-size: 22px;
+}
+
+.explore-box p,
+.consult-box p {
+  max-width: 600px;
+  margin: 12px auto 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #717182;
+}
+
+.consult-box p {
+  color: #b8b8c4;
+}
+
+.explore-box .enroll,
+.consult-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.consult-btn {
+  background: white;
+  color: #030213;
+}
