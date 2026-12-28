@@ -592,3 +592,159 @@ a {
   object-fit: cover;
   border-radius: 12px;
 }
+.career {
+  max-width: 1064px;
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+.career-header {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.career-header h2 {
+  margin: 12px 0;
+  font-size: 32px;
+}
+
+.career-header p {
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #717182;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 32px;
+  padding: 4px;
+  border-radius: 12px;
+  background: #ececf0;
+}
+
+.tab {
+  flex: 1;
+  padding: 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: white;
+}
+
+.jobs-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.jobs-top h3 {
+  font-size: 18px;
+}
+
+.jobs-count {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border: 1px solid #ececf0;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.jobs-top .enroll {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.job {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 20px;
+  border: 1px solid #ececf0;
+  border-radius: 14px;
+}
+
+.job-img {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.job-main {
+  flex: 1;
+}
+
+.job-main h3 {
+  font-size: 16px;
+}
+
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 4px 0 12px;
+  font-size: 13px;
+  color: #717182;
+}
+
+.remote {
+  padding: 0 8px;
+  border-radius: 6px;
+  background: #ececf0;
+  color: #030213;
+}
+
+.job-main p {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #717182;
+}
+
+.job-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.job-side span {
+  font-size: 12px;
+  color: #717182;
+}
+
+.job-side .enroll {
+  margin-top: auto;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.job-img {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.jobs-more {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.view-all {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+}
