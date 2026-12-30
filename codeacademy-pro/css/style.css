@@ -891,3 +891,168 @@ a {
   height: 100%;
   object-fit: cover;
 }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.story {
+    border: 1px solid #ececf0;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    background: #fff;
+}
+
+.story-head {
+    margin-bottom: 20px;
+}
+
+.story-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.story-head h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.story-head span {
+    font-size: 14px;
+    color: #717182;
+}
+
+.story-numbers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.story-numbers strong {
+    display: block;
+    font-size: 24px;
+}
+
+.story-numbers span {
+    font-size: 12px;
+    color: #717182;
+}
+
+.story p {
+    font-style: italic;
+    color: #717182;
+    margin-bottom: 16px;
+}
+
+.cta-box {
+    margin-top: 40px;
+    padding: 48px 24px;
+    border-radius: 16px;
+    background: #f3f3f5;
+    text-align: center;
+}
+
+.cta-box h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.cta-box p {
+    max-width: 600px;
+    margin: 0 auto 24px;
+    color: #717182;
+}
+.partners-intro {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.partners-intro h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.partners-intro p {
+    color: #717182;
+    font-size: 14px;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 24px;
+    text-align: center;
+}
+
+.partner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.partner-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: #030213;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.employer-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    margin-top: 48px;
+    padding: 32px;
+    border-radius: 16px;
+    background: #ececf0;
+}
+
+.employer-text {
+    max-width: 520px;
+}
+
+.employer-text h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.employer-text p {
+    color: #717182;
+    margin-bottom: 20px;
+}
+
+.employer-stats {
+    display: flex;
+    gap: 64px;
+    text-align: center;
+}
+
+.employer-stats strong {
+    display: block;
+    font-size: 28px;
+}
+
+.employer-stats span {
+    font-size: 14px;
+    color: #717182;
+}

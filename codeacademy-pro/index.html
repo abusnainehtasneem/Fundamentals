@@ -133,7 +133,7 @@
 
             <article class="card">
                 <div class="card-image">
-                    <img src="images/uiux1.jpeg" alt="fullstack picture">
+                    <img src="images/uiux1.jpeg" alt="uiux picture">
                     <span class="card-level">Beginner to Advanced</span>
                     <span class="card-rating">★ 4.8</span>
                 </div>
@@ -178,7 +178,7 @@
 
             <article class="card">
                 <div class="card-image">
-                    <img src="images/data.jpeg" alt="fullstack picture">
+                    <img src="images/data.jpeg" alt="data picture">
                     <span class="card-level">Intermediate to Advanced</span>
                     <span class="card-rating">★ 4.9</span>
                 </div>
@@ -223,7 +223,7 @@
 
             <article class="card">
                 <div class="card-image">
-                     <img src="images/cyber.jpeg" alt="fullstack picture">
+                     <img src="images/cyber.jpeg" alt="cyber picture">
                     <span class="card-level">Intermediate to Advanced</span>
                     <span class="card-rating">★ 4.7</span>
                 </div>
@@ -404,11 +404,12 @@
         </div>
 
         <div class="tabs">
-            <button class="tab active">Current Openings</button>
-            <button class="tab">Success Stories</button>
-            <button class="tab">Hiring Partners</button>
+            <button class="tab active" data-tab="openings">Current Openings</button>
+            <button class="tab" data-tab="stories">Success Stories</button>
+            <button class="tab" data-tab="partners">Hiring Partners</button>
         </div>
 
+     <div class="tab-panel active" id="openings">
         <div class="jobs-top">
             <h3>Latest Job Opportunities <span class="jobs-count">127 Active Jobs</span></h3>
             <a class="enroll" href="#">Post a Job</a>
@@ -492,7 +493,114 @@
         </article>
                 <div class="jobs-more">
             <a class="outline view-all" href="#">View All Jobs</a>
+        </div>     
+       </div>
+
+        <div class="tab-panel" id="stories">
+            <div class="stories-grid">
+                <article class="story">
+                    <div class="story-head">
+                        <img class="story-avatar" src="images/women.jpg" alt="women pic">
+                        <h3>Sarah Johnson</h3>
+                        <span>Full Stack Developer at Netflix</span>
+                    </div>
+                    <div class="story-numbers">
+                    <div>
+                    <strong>$120k</strong>
+                    <span>Starting Salary</span>
+                    </div>
+                    <div>
+                        <span>3 months after graduation</span>
+                    </div>
+                    </div>
+                    <p>"From retail manager to Netflix developer in 6 months. The bootcamp changed my life!"</p>
+                    <div class="stars">★★★★★</div>
+                
+            </article>
+
+            <article class="story">
+                    <div class="story-head">
+                        <img class="story-avatar" src="images/man.jpg" alt="men pic">
+                        <h3>Mike Chen</h3>
+                        <span>UX Designer at Spotify</span>
+                    </div>
+                    <div class="story-numbers">
+                    <div>
+                    <strong>$105k</strong>
+                    <span>Starting Salary</span>
+                    </div>
+                    <div>
+                        <span>2 months after graduation</span>
+                    </div>
+                    </div>
+                    <p>"The portfolio I built during the program got me interviews at 5 top companies."</p>
+                    <div class="stars">★★★★★</div>
+               
+            </article>
+
+            <article class="story">
+                    <div class="story-head">
+                        <img class="story-avatar" src="images/emely.jpg" alt="emily pic">
+                        <h3>Emily Davis</h3>
+                        <span>Frontend Lead at Airbnb</span>
+                    </div>
+                <div>
+                    <div class="story-numbers">
+                        <strong>$135k</strong>
+                        <span>Starting Salary</span>
+                    </div>
+                    <div>
+                        <span>4 months after graduation</span>
+                    </div>
+                </div>
+                    <p>"Not only did I land a great job, but I was promoted to team lead within a year!"</p>
+                    <div class="stars">★★★★★</div>
+                
+            </article>
+            
+            </div>
+             <div class="cta-box">
+            <h3>Ready to Write Your Success Story?</h3>
+            <p>Join our next cohort and get the skills, support, and network you need to land your dream tech job.</p>
+            <a class="enroll" href="#">Start your Journey</a>
         </div>
+        </div>
+       
+        <div class="tab-panel" id="partners">
+            <div class="partners-intro">
+                <h3>Trusted by Industry Leaders</h3>
+                <p>Our graduates work at some of the world's most innovative companies</p>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner"><span class="partner-logo">G</span><span>Google</span></div>
+                <div class="partner"><span class="partner-logo">N</span><span>Netflix</span></div>
+                <div class="partner"><span class="partner-logo">S</span><span>Spotify</span></div>
+                <div class="partner"><span class="partner-logo">A</span><span>Airbnb</span></div>
+                <div class="partner"><span class="partner-logo">U</span><span>Uber</span></div>
+                <div class="partner"><span class="partner-logo">M</span><span>Meta</span></div>
+            </div>
+
+            <div class="employer-box">
+                <div class="employer-text">
+                    <h3>Employer Partnership Program</h3>
+                    <p>Connect with our talented graduates and find your next great hire. Our graduates are job-ready with modern skills and real-world experience.</p>
+                    <a class="enroll" href="#">Partner with Us</a>
+                </div>
+                <div class="employer-stats">
+                    <div>
+                        <strong>94%</strong>
+                        <span>Hiring Success Rate</span>
+                    </div>
+                    <div>
+                        <strong>500+</strong>
+                        <span>Partner Companies</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
     </section>
 
     <footer class="footer">
@@ -573,5 +681,6 @@
             </div>
         </div>
     </footer>
+        <script src="js/script.js"></script>
 </body>
 </html>
